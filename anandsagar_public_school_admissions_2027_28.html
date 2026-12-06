@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions Open 2027-2028 | AnandSagar Public School, Tasgaon</title>
+  
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Outfit"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#091e42',
+              blue: '#134074',
+              royal: '#1d4ed8',
+              gold: '#e67e22',
+              accent: '#f39c12',
+              light: '#eef4fc'
+            }
+          },
+          animation: {
+            'pulse-subtle': 'pulseSubtle 2.5s infinite ease-in-out',
+            'bounce-slow': 'bounce 2.5s infinite',
+            'gradient-x': 'gradientX 6s ease infinite',
+            'float': 'float 3.5s ease-in-out infinite',
+            'shimmer': 'shimmer 2.5s linear infinite',
+          },
+          keyframes: {
+            pulseSubtle: {
+              '0%, 100%': { transform: 'scale(1)', opacity: '1' },
+              '50%': { transform: 'scale(1.03)', opacity: '0.95' },
+            },
+            gradientX: {
+              '0%, 100%': { 'background-size': '200% 200%', 'background-position': 'left center' },
+              '50%': { 'background-size': '200% 200%', 'background-position': 'right center' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '-200% 0' },
+              '100%': { backgroundPosition: '200% 0' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom animations and styling */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .badge-ribbon {
+      clip-path: polygon(100% 0%, 93% 50%, 100% 100%, 0% 100%, 7% 50%, 0% 0%);
+    }
+    .text-glow {
+      text-shadow: 0 0 25px rgba(243, 156, 18, 0.45);
+    }
+    .typing-cursor::after {
+      content: '|';
+      animation: blink 0.9s infinite;
+      color: #f39c12;
+      font-weight: 300;
+    }
+    .walking-students {
+      transform-origin: center bottom;
+      filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.3));
+      animation: studentWalk 1.35s ease-in-out infinite;
+    }
+    @keyframes studentWalk {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(-1deg); }
+      25% { transform: translate3d(3px, -4px, 0) rotate(0.8deg); }
+      50% { transform: translate3d(6px, 0, 0) rotate(1deg); }
+      75% { transform: translate3d(3px, -4px, 0) rotate(-0.8deg); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 650ms ease, transform 650ms ease;
+    }
+    .js .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-gold selection:text-white font-sans overflow-x-hidden">
+
+  <!-- TOP ANNOUNCEMENT & CONTACT BAR -->
+  <div class="bg-gradient-to-r from-brand-navy via-brand-blue to-brand-navy text-white text-xs md:text-sm py-2 px-4 border-b border-brand-blue/30 sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <!-- Tagline & Badge -->
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-400 text-brand-navy animate-pulse">
+          <i class="fa-solid fa-bell mr-1"></i> ADMISSION OPEN
+        </span>
+        <span class="font-medium text-slate-200">CBSE Affiliated (Pre-Nursery to 10th) | Session 2027–2028</span>
+      </div>
+
+      <!-- Quick Action Buttons -->
+      <div class="flex items-center flex-wrap gap-2 text-xs">
+        <span class="text-slate-300 hidden md:inline"><i class="fa-solid fa-phone mr-1"></i> Helpline:</span>
+        <a href="tel:8080549535" class="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition font-semibold flex items-center gap-1.5 border border-white/20">
+          <i class="fa-solid fa-phone text-emerald-400 text-xs"></i> 8080549535
+        </a>
+        <a href="tel:9359189830" class="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition font-semibold flex items-center gap-1.5 border border-white/20">
+          <i class="fa-solid fa-phone text-emerald-400 text-xs"></i> 9359189830
+        </a>
+        <div class="h-4 w-px bg-white/20 mx-1 hidden sm:block"></div>
+        <a href="https://anandsagarpublicschool.edu.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition flex items-center gap-1">
+          <i class="fa-solid fa-globe text-amber-400"></i> <span class="hidden sm:inline">Official Web</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION & BRAND HEADER -->
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm z-40 relative">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-3.5 flex flex-wrap items-center justify-center sm:justify-between gap-3 sm:gap-4">
+      
+      <!-- Logo and Titles -->
+      <a href="#hero" class="flex min-w-0 items-center gap-2.5 sm:gap-3.5 group">
+        <div class="relative w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex-shrink-0 rounded-full shadow-lg overflow-hidden bg-white group-hover:scale-105 transition duration-300">
+          <img src="images/WhatsApp%20Image%202026-12-06%20at%202.58.13%20PM.jpeg"
+               alt="AnandSagar Educational Trust school logo"
+               class="w-full h-full object-contain">
+        </div>
+        <div class="min-w-0">
+          <h1 class="font-heading font-extrabold text-base sm:text-xl md:text-2xl text-brand-navy tracking-tight leading-tight uppercase flex flex-wrap items-center gap-2">
+            AnandSagar Public School
+            <span class="text-xs bg-amber-500 text-white font-bold px-2 py-0.5 rounded hidden sm:inline-block">With Hostel</span>
+          </h1>
+          <p class="text-[11px] sm:text-xs md:text-sm font-semibold text-brand-blue flex flex-wrap items-center gap-1.5">
+            <i class="fa-solid fa-location-dot text-red-500"></i> Chinchani, Tasgaon (Dist. Sangli)
+            <span class="text-slate-400 hidden sm:inline">|</span>
+            <span class="text-emerald-700 hidden sm:inline font-bold">CBSE Affiliation</span>
+          </p>
+        </div>
+      </a>
+
+      <!-- Quick Dual WhatsApp Contact Buttons -->
+      <div class="flex w-full flex-wrap items-center justify-center gap-2 sm:w-auto sm:justify-end sm:gap-2.5">
+        <!-- WhatsApp Line 1 -->
+        <a href="https://wa.me/918080549535?text=Hello%20AnandSagar%20Public%20School,%20I%20am%20inquiring%20about%20admissions%20for%20Session%202027-2028." 
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm shadow-md hover:shadow-emerald-500/25 transition duration-200 group">
+          <i class="fa-brands fa-whatsapp text-lg text-emerald-200 group-hover:scale-125 transition"></i>
+          <span class="hidden md:inline font-semibold">WhatsApp 1:</span> 8080549535
+        </a>
+
+        <!-- WhatsApp Line 2 -->
+        <a href="https://wa.me/919359189830?text=Hello%20AnandSagar%20Public%20School,%20I%20am%20inquiring%20about%20admissions%20for%20Session%202027-2028." 
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-2.5 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm shadow-md hover:shadow-emerald-500/25 transition duration-200 group">
+          <i class="fa-brands fa-whatsapp text-lg text-emerald-200 group-hover:scale-125 transition"></i>
+          <span class="hidden md:inline font-semibold">WhatsApp 2:</span> 9359189830
+        </a>
+
+        <a href="#admission-form" aria-label="Apply now for admission" class="inline-flex w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex-col items-center justify-center gap-1 rounded-full bg-brand-gold hover:bg-amber-600 text-white font-bold text-[11px] sm:text-xs text-center leading-tight shadow-md hover:shadow-lg hover:scale-105 transition">
+          <i class="fa-solid fa-file-signature text-base sm:text-lg"></i>
+          <span>Apply Now</span>
+        </a>
+      </div>
+
+    </div>
+    <nav aria-label="Main navigation" class="border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center sm:justify-end gap-x-3 sm:gap-x-5 gap-y-2 py-2 text-xs sm:text-sm font-semibold text-slate-600">
+        <a href="#features" class="hover:text-brand-blue transition">Why AnandSagar</a>
+        <a href="#founder" class="hover:text-brand-blue transition">Our Founder</a>
+        <a href="#campus-life" class="hover:text-brand-blue transition">Campus</a>
+        <a href="#admission-form" class="hover:text-brand-blue transition">Admissions</a>
+        <a href="#contact" class="hover:text-brand-blue transition">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH ADMISSION BANNER & ANIMATION -->
+  <section id="hero" class="relative overflow-hidden bg-gradient-to-b from-brand-navy via-brand-blue to-slate-900 text-white pt-10 pb-16 lg:py-20">
+    <!-- Background Decor Rings -->
+    <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-royal/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-brand-accent/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Ribbon Badge -->
+      <div class="flex items-center justify-center gap-2 sm:gap-4 mb-6">
+        <img src="images/students-transparent.png"
+             alt="Happy schoolchildren with backpacks"
+             decoding="async"
+             class="walking-students w-20 h-24 sm:w-28 sm:h-32 md:w-36 md:h-40 flex-shrink-0 object-contain">
+        <div class="flex min-w-0 max-w-full flex-1 flex-wrap items-center justify-center gap-1.5 sm:flex-none sm:gap-2.5 px-2.5 sm:px-5 md:px-7 py-3 sm:py-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 text-amber-300 text-sm sm:text-xl md:text-2xl leading-tight font-extrabold tracking-wide sm:tracking-wider uppercase text-center animate-bounce-slow shadow-lg">
+          <i class="fa-solid fa-graduation-cap hidden sm:inline"></i>
+          <span class="min-w-0">Admissions Open for Session 2027–2028</span>
+          <i class="fa-solid fa-sparkles hidden sm:inline text-amber-400"></i>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Text Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          
+          <div class="inline-block bg-brand-gold/20 border border-brand-gold/40 text-amber-300 text-xs font-semibold px-3 py-1 rounded-md uppercase tracking-wider">
+            AnandSagar Educational Trust • Estd 2010
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold leading-tight tracking-tight text-white">
+            Determination To <span class="bg-gradient-to-r from-amber-300 via-amber-400 to-orange-400 bg-clip-text text-transparent">Excel</span>
+          </h2>
+
+          <!-- Animated Dynamic Typist text -->
+          <div class="text-lg sm:text-xl md:text-2xl font-medium text-slate-200 min-h-[3rem] flex items-center justify-center lg:justify-start">
+            <span class="mr-2 text-amber-400 font-bold"><i class="fa-solid fa-quote-left mr-1 opacity-70"></i></span>
+            <span id="animated-text" class="typing-cursor text-white font-semibold">Determination to Excel in Every Field</span>
+          </div>
+
+          <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            "Shaping bright minds for a brighter tomorrow! Admissions are now open for 2027–2028 at AnandSagar Public School, Tasgaon. Give your child the foundation to determine and excel."
+          </p>
+
+          <!-- Core Curriculum & Facilities Pills -->
+          <div class="flex flex-wrap gap-2.5 justify-center lg:justify-start pt-2">
+            <span class="bg-white/10 hover:bg-white/15 px-3 py-1.5 rounded-lg text-xs font-semibold border border-white/10 flex items-center gap-1.5 transition">
+              <i class="fa-solid fa-child text-amber-400"></i> Pre-Nursery to 10th
+            </span>
+            <span class="bg-white/10 hover:bg-white/15 px-3 py-1.5 rounded-lg text-xs font-semibold border border-white/10 flex items-center gap-1.5 transition">
+              <i class="fa-solid fa-award text-amber-400"></i> CBSE Affiliated
+            </span>
+            <span class="bg-white/10 hover:bg-white/15 px-3 py-1.5 rounded-lg text-xs font-semibold border border-white/10 flex items-center gap-1.5 transition">
+              <i class="fa-solid fa-bed text-amber-400"></i> Safe Hostel Campus
+            </span>
+            <span class="bg-white/10 hover:bg-white/15 px-3 py-1.5 rounded-lg text-xs font-semibold border border-white/10 flex items-center gap-1.5 transition">
+              <i class="fa-solid fa-bullseye text-amber-400"></i> MH-CET | JEE | NCC | NDA
+            </span>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+            <a href="#admission-form" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white font-bold text-center shadow-lg hover:shadow-orange-500/30 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              <i class="fa-solid fa-file-pen text-lg"></i> Apply for 2027-28 Admission
+            </a>
+            <div class="flex items-center gap-2 w-full sm:w-auto">
+              <a href="tel:8080549535" class="flex-1 sm:flex-none px-4 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-center transition flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-phone text-emerald-400"></i> Call 8080549535
+              </a>
+              <a href="tel:9359189830" class="flex-1 sm:flex-none px-4 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-center transition flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-phone text-emerald-400"></i> Call 9359189830
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Visual / School Building Card -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Glowing gradient frame -->
+            <div class="absolute -inset-1.5 bg-gradient-to-r from-amber-500 via-brand-royal to-emerald-500 rounded-3xl blur-md opacity-75 animate-pulse-subtle"></div>
+            
+            <div class="relative bg-slate-900 rounded-2xl overflow-hidden shadow-2xl border border-white/20 group">
+              <!-- School Building Image with fallback -->
+              <div class="aspect-[4/3] overflow-hidden relative">
+                <img src="images/school-campus.jpg" 
+                     alt="AnandSagar Public School Campus" 
+                     fetchpriority="high" decoding="async"
+                     class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700 ease-out">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                
+                <div class="absolute bottom-4 left-4 right-4 text-white">
+                  <h3 class="font-heading font-bold text-lg md:text-xl">Spacious & Safe Academic Campus</h3>
+                  <p class="text-xs text-slate-300">Equipped with Smart Tech, Hostels, Sports Complex & STEM Innovation</p>
+                </div>
+              </div>
+
+              <!-- Quick Highlights strip -->
+              <div class="grid grid-cols-3 divide-x divide-white/10 bg-brand-navy/80 p-3 text-center text-xs">
+                <div>
+                  <p class="text-amber-400 font-bold text-base">Nursery - 10th</p>
+                  <p class="text-slate-400 text-[11px]">CBSE Curriculum</p>
+                </div>
+                <div>
+                  <p class="text-amber-400 font-bold text-base">Hostel</p>
+                  <p class="text-slate-400 text-[11px]">Full Boarding & Care</p>
+                </div>
+                <div>
+                  <p class="text-amber-400 font-bold text-base">Specialised</p>
+                  <p class="text-slate-400 text-[11px]">NDA / JEE / CET</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUICK ACTION WHATSAPP CONNECT BAR -->
+  <section class="bg-amber-500 py-4 px-4 shadow-inner">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-brand-navy">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-emerald-600 text-xl shadow flex-shrink-0 animate-bounce">
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <div>
+          <h4 class="font-heading font-extrabold text-sm sm:text-base tracking-wide">CONNECT DIRECTLY WITH ADMISSION COUNSELOR</h4>
+          <p class="text-xs font-medium text-brand-navy/80">Get prospectus, fee structure & campus tour schedule immediately on WhatsApp</p>
+        </div>
+      </div>
+
+      <div class="flex items-center flex-wrap gap-2.5">
+        <a href="https://wa.me/918080549535?text=Hello%20Admission%20Team%2C%20Please%20send%20me%20information%20for%20Admissions%202027-28." 
+           target="_blank" rel="noopener noreferrer"
+           class="bg-brand-navy hover:bg-slate-900 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-xl flex items-center gap-2 shadow hover:shadow-lg transition">
+          <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i> Chat on 8080549535
+        </a>
+        <a href="https://wa.me/919359189830?text=Hello%20Admission%20Team%2C%20Please%20send%20me%20information%20for%20Admissions%202027-28." 
+           target="_blank" rel="noopener noreferrer"
+           class="bg-brand-navy hover:bg-slate-900 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-xl flex items-center gap-2 shadow hover:shadow-lg transition">
+          <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i> Chat on 9359189830
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY FEATURES & FACILITIES GRID (FLYER RECREATION) -->
+  <section id="features" class="py-16 bg-slate-50 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-brand-blue font-bold tracking-wider uppercase text-xs sm:text-sm bg-blue-100 px-3 py-1 rounded-full">World-Class Environment</span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-brand-navy mt-3">Why Choose AnandSagar Public School?</h2>
+        <div class="w-20 h-1.5 bg-brand-gold mx-auto my-3 rounded-full"></div>
+        <p class="text-slate-600 text-sm sm:text-base">Comprehensive academic, sports, moral, and technological education tailored for modern achievers.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Feature 1: Modern Sports Facilities -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-futbol group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">Modern Sports Facilities</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Spacious playground, basketball court, badminton, cricket, chess club, and certified athletic coaches.</p>
+        </div>
+
+        <!-- Feature 2: High-Tech Classrooms -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-chalkboard-user group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">High-Tech Classrooms</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Smart interactive digital panels, audio-visual instruction, and modern computer labs for hands-on tech learning.</p>
+        </div>
+
+        <!-- Feature 3: Robotics & STEAM Lab -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-robot group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">Robostorms STEAM Lab</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Dedicated robotics, IoT kits, mechanics, and experiential science labs encouraging creative young innovators.</p>
+        </div>
+
+        <!-- Feature 4: Hostel Facility -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-bed group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">Hostel & Dining Facility</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Safe, hygienic residential dorms, disciplined pastoral wardens, and nutritious cafeteria meals in a huge dining hall.</p>
+        </div>
+
+        <!-- Feature 5: Specialised Coaching -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-graduation-cap group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">MH-CET | JEE | NCC | NDA</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Special coaching batches for national competitive examinations, civil defense training, and military preparedness.</p>
+        </div>
+
+        <!-- Feature 6: Digitally Secure Campus -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-shield-halved group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">Digitally Secure Campus</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">24/7 CCTV surveillance across classrooms and playgrounds, strict security protocols, and verified school bus transport.</p>
+        </div>
+
+        <!-- Feature 7: Cultural & Music Training -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-guitar group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">Music, Arts & Activity</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Vocal and instrumental coaching (Tabla, Guitar, Harmonium, Congo), arts and crafts room, and cultural enrichment.</p>
+        </div>
+
+        <!-- Feature 8: Board Results & Dedicated Faculty -->
+        <div class="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 hover:border-brand-blue/30 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl mb-4 group-hover:bg-brand-royal transition shadow-md">
+            <i class="fa-solid fa-trophy group-hover:scale-110 transition"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy mb-2">Excellent Board Results</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Proven academic track record with 100% board outcomes, driven by highly qualified, warm, and attentive teaching staff.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOUNDER PROFILE -->
+  <section id="founder" class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 items-center gap-8 md:gap-12">
+        <div class="md:col-span-5 reveal">
+          <div class="relative max-w-sm mx-auto">
+            <div class="absolute -inset-2 rounded-[2rem] bg-gradient-to-br from-amber-400 to-brand-blue opacity-25 blur-lg"></div>
+            <img src="images/Wing%20Commander%20Sanjay%20A%20patil%20Retd%20Founder%20President%20.jepg"
+                 alt="Wing Commander Sanjay A. Patil (Retd.), Founder President"
+                 loading="lazy" decoding="async"
+                 class="relative w-full aspect-[4/5] object-cover object-top rounded-[2rem] shadow-xl border-4 border-white">
+          </div>
+        </div>
+        <div class="md:col-span-7 reveal">
+          <span class="inline-flex items-center gap-2 text-brand-blue font-bold tracking-wider uppercase text-xs sm:text-sm bg-blue-100 px-3 py-1 rounded-full">
+            <i class="fa-solid fa-compass"></i> Leadership & Vision
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-brand-navy mt-4">A vision shaped by determination</h2>
+          <div class="w-16 h-1.5 bg-brand-gold my-4 rounded-full"></div>
+          <p class="text-lg font-semibold text-slate-700">Wing Commander Sanjay A. Patil (Retd.)</p>
+          <p class="text-brand-blue font-bold text-sm mt-1">Founder President, AnandSagar Educational Trust</p>
+          <p class="text-slate-600 leading-relaxed mt-5">
+            AnandSagar Public School is built around a commitment to learning, discipline, and helping every student discover their strengths. We welcome families to visit the campus, meet the school team, and explore the learning environment.
+          </p>
+          <a href="#admission-form" class="inline-flex items-center gap-2 mt-6 bg-brand-navy hover:bg-brand-blue text-white font-bold px-5 py-3 rounded-xl shadow-md hover:shadow-lg transition">
+            <i class="fa-solid fa-calendar-check"></i> Plan a campus visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS LIFE GALLERY SECTION -->
+  <section id="campus-life" class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-brand-blue font-bold tracking-wider uppercase text-xs sm:text-sm bg-blue-100 px-3 py-1 rounded-full">Real Campus Life</span>
+          <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-brand-navy mt-2">Glimpses of AnandSagar</h2>
+        </div>
+        <p class="text-slate-600 text-sm max-w-md mt-3 md:mt-0">Experience how our students learn, create, practice, and thrive in an environment centered around determination.</p>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Image 1: Main Campus Building -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/school-campus.jpg" 
+               alt="School Building & Grounds" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Campus Architecture</span>
+            <h4 class="font-bold text-base">Spacious Main School & Playgrounds</h4>
+          </div>
+        </div>
+
+        <!-- Image 2: Computer & IT Lab -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/computer-lab-8.jpg" 
+               alt="Computer Laboratory" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Digital Education</span>
+            <h4 class="font-bold text-base">Fully Equipped Computer Lab</h4>
+          </div>
+        </div>
+
+        <!-- Image 3: Robotics & Innovation -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/robotic-lab-1.jpg" 
+               alt="Robotics and innovation laboratory" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Robostorms STEAM Lab</span>
+            <h4 class="font-bold text-base">Hands-on Robotics & Engineering</h4>
+          </div>
+        </div>
+
+        <!-- Image 4: Music & Cultural Activity -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/music-room-6.jpg" 
+               alt="Music & Performing Arts Room" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Creative Arts</span>
+            <h4 class="font-bold text-base">Vocal & Instrumental Music Studio</h4>
+          </div>
+        </div>
+
+        <!-- Image 5: Science laboratory -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/science-lab-9.jpg" 
+               alt="Science laboratory" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Discovery & Experiment</span>
+            <h4 class="font-bold text-base">Explore Science Through Practice</h4>
+          </div>
+        </div>
+
+        <!-- Image 6: Art and craft room -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/art-room-6.jpg" 
+               alt="Art and craft room" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Creative Expression</span>
+            <h4 class="font-bold text-base">Art, Craft & Imagination</h4>
+          </div>
+        </div>
+
+        <!-- Image 7: Sports facilities -->
+        <div class="relative group rounded-2xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] reveal">
+          <img src="images/sports-13.jpg" 
+               alt="School sports and physical education" 
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-90"></div>
+          <div class="absolute bottom-3.5 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Move, Play & Grow</span>
+            <h4 class="font-bold text-base">Sports & Physical Education</h4>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ADMISSIONS PROCESS / CRITERIA SECTION -->
+  <section class="py-14 bg-gradient-to-b from-brand-navy to-brand-blue text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-white">Your child’s next chapter starts here</h2>
+        <p class="text-slate-300 text-sm mt-2">Smooth and transparent registration for Pre-Nursery through 10th Standard</p>
+        <p class="text-amber-200 font-semibold text-sm mt-3">Admissions are open for 2027–2028. Contact our team to check class availability and arrange a campus visit.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 relative">
+        <div class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-sm relative">
+          <span class="text-4xl font-heading font-black text-amber-400 opacity-60">01</span>
+          <h3 class="text-lg font-bold mt-2">Send an inquiry</h3>
+          <p class="text-slate-300 text-sm mt-1">Share your child’s details using the WhatsApp inquiry form or call the admission team.</p>
+        </div>
+        
+        <div class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-sm relative">
+          <span class="text-4xl font-heading font-black text-amber-400 opacity-60">02</span>
+          <h3 class="text-lg font-bold mt-2">Visit the campus</h3>
+          <p class="text-slate-300 text-sm mt-1">Meet our principal and academic mentors, explore our hostel, labs, and modern sports grounds.</p>
+        </div>
+
+        <div class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-sm relative">
+          <span class="text-4xl font-heading font-black text-amber-400 opacity-60">03</span>
+          <h3 class="text-lg font-bold mt-2">Complete admission</h3>
+          <p class="text-slate-300 text-sm mt-1">Submit basic verification documents and finalize your ward's admission for academic year 2027–2028.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSION INQUIRY FORM (WHATSAPP CONNECTED) -->
+  <section id="admission-form" class="py-16 bg-slate-100 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      
+      <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+        
+        <!-- Form Header -->
+        <div class="bg-gradient-to-r from-brand-navy via-brand-blue to-slate-900 text-white p-6 sm:p-8 text-center relative">
+          <div class="inline-block bg-amber-400 text-brand-navy font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-wider mb-2">
+            Admissions 2027-2028
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-heading font-bold">Request admission information</h2>
+          <p class="text-slate-300 text-sm mt-1.5 max-w-xl mx-auto">
+            Fill in the details below. WhatsApp will open with your inquiry ready to review; tap Send there to contact the admissions office.
+          </p>
+        </div>
+
+        <!-- Form Body -->
+        <form id="whatsappAdmissionForm" class="p-6 sm:p-10 space-y-5">
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Student Full Name -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5" for="studentName">
+                Student's Full Name <span class="text-red-500">*</span>
+              </label>
+              <input type="text" id="studentName" name="studentName" autocomplete="name" required placeholder="e.g. Aarav Patil"
+                     class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-sm">
+            </div>
+
+            <!-- Parent / Guardian Name -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5" for="parentName">
+                Parent / Guardian Name <span class="text-red-500">*</span>
+              </label>
+              <input type="text" id="parentName" name="parentName" autocomplete="name" required placeholder="e.g. Ramesh Patil"
+                     class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-sm">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Contact Phone Number -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5" for="contactPhone">
+                Contact Phone Number <span class="text-red-500">*</span>
+              </label>
+              <input type="tel" id="contactPhone" name="contactPhone" autocomplete="tel-national" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a 10-digit Indian mobile number" required placeholder="10-digit Indian mobile number"
+                     class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-sm">
+            </div>
+
+            <!-- Grade / Standard -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5" for="gradeLevel">
+                Grade / Class Seeking <span class="text-red-500">*</span>
+              </label>
+              <select id="gradeLevel" required
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-sm bg-white">
+                <option value="" disabled selected>Select Class / Grade</option>
+                <option value="Pre-Nursery">Pre-Nursery</option>
+                <option value="Nursery">Nursery</option>
+                <option value="LKG">LKG</option>
+                <option value="UKG">UKG</option>
+                <option value="Class 1st">Class 1st</option>
+                <option value="Class 2nd">Class 2nd</option>
+                <option value="Class 3rd">Class 3rd</option>
+                <option value="Class 4th">Class 4th</option>
+                <option value="Class 5th">Class 5th</option>
+                <option value="Class 6th">Class 6th</option>
+                <option value="Class 7th">Class 7th</option>
+                <option value="Class 8th">Class 8th</option>
+                <option value="Class 9th">Class 9th</option>
+                <option value="Class 10th">Class 10th</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Hostel Facility Needed? -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Hostel Boarding Facility Required?
+              </label>
+              <div class="flex items-center gap-6 pt-2">
+                <label class="inline-flex items-center gap-2 cursor-pointer text-sm font-semibold">
+                  <input type="radio" name="hostelFacility" value="Yes" class="w-4 h-4 text-brand-blue focus:ring-brand-blue">
+                  Yes, Hostel Required
+                </label>
+                <label class="inline-flex items-center gap-2 cursor-pointer text-sm font-semibold">
+                  <input type="radio" name="hostelFacility" value="No, Day Scholar" checked class="w-4 h-4 text-brand-blue focus:ring-brand-blue">
+                  No, Day Scholar
+                </label>
+              </div>
+            </div>
+
+            <!-- Which WhatsApp Number to Send Inquiry To -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Send Application Directly To:
+              </label>
+              <select id="targetWhatsApp" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-sm bg-white font-medium">
+                <option value="918080549535">Admission Office 1 (8080549535)</option>
+                <option value="919359189830">Admission Office 2 (9359189830)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Additional Notes / Query -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5" for="parentMessage">
+              Any Questions or Specific Requirements
+            </label>
+            <textarea id="parentMessage" rows="3" placeholder="Tell us about previous school, fee inquiry, transport needs, or scholarship questions..."
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-blue focus:border-brand-blue outline-none transition text-sm"></textarea>
+          </div>
+
+          <!-- Submit Buttons -->
+          <div class="pt-2">
+            <button type="submit" 
+                    class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-emerald-600/30 transition duration-200 flex items-center justify-center gap-2 text-base">
+              <i class="fa-brands fa-whatsapp text-2xl"></i>
+              <span>Submit Admission Form via WhatsApp</span>
+            </button>
+            <p id="formStatus" class="text-center text-xs text-slate-500 mt-2" role="status" aria-live="polite">
+              <i class="fa-solid fa-arrow-up-right-from-square text-slate-400"></i> WhatsApp will open with your inquiry ready to review and send.
+            </p>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT & LOCATION DETAILS -->
+  <section id="contact" class="py-14 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- School Address -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-blue flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div>
+            <h4 class="font-heading font-bold text-base text-brand-navy">Campus Location</h4>
+            <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+              AnandSagar Public School<br>
+              Chinchani, Tasgaon<br>
+              District Sangli, Maharashtra, India
+            </p>
+          </div>
+        </div>
+
+        <!-- Phone Lines -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-blue flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <div>
+            <h4 class="font-heading font-bold text-base text-brand-navy">Direct Call Support</h4>
+            <div class="space-y-1 mt-1 text-sm">
+              <div>
+                <a href="tel:8080549535" class="text-brand-blue font-bold hover:underline flex items-center gap-1.5">
+                  <i class="fa-solid fa-phone text-xs text-emerald-600"></i> +91 8080549535
+                </a>
+              </div>
+              <div>
+                <a href="tel:9359189830" class="text-brand-blue font-bold hover:underline flex items-center gap-1.5">
+                  <i class="fa-solid fa-phone text-xs text-emerald-600"></i> +91 9359189830
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Website & Trust -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-blue flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <div>
+            <h4 class="font-heading font-bold text-base text-brand-navy">Official Portal</h4>
+            <p class="text-slate-600 text-sm mt-1">
+              Visit our full institutional website for official notifications & academics:
+            </p>
+            <a href="https://anandsagarpublicschool.edu.in" target="_blank" rel="noopener noreferrer" class="inline-block mt-1 font-semibold text-brand-royal hover:underline text-sm break-all">
+              https://anandsagarpublicschool.edu.in
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-navy text-slate-400 text-xs py-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <div>
+        <p class="font-semibold text-slate-200">AnandSagar Public School, Chinchani, Tasgaon</p>
+        <p class="text-[11px] text-slate-500 mt-0.5">Run by AnandSagar Educational Trust (Estd. 2010) • Affiliated with CBSE (Nursery to 10th)</p>
+      </div>
+
+      <!-- Quick WhatsApp Icons in Footer -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/918080549535" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white/10 hover:bg-emerald-600 text-white flex items-center justify-center transition" title="WhatsApp 8080549535">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+        </a>
+        <a href="https://wa.me/919359189830" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white/10 hover:bg-emerald-600 text-white flex items-center justify-center transition" title="WhatsApp 9359189830">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+        </a>
+        <a href="tel:8080549535" class="w-8 h-8 rounded-full bg-white/10 hover:bg-amber-600 text-white flex items-center justify-center transition" title="Call 8080549535">
+          <i class="fa-solid fa-phone text-xs"></i>
+        </a>
+        <a href="tel:9359189830" class="w-8 h-8 rounded-full bg-white/10 hover:bg-amber-600 text-white flex items-center justify-center transition" title="Call 9359189830">
+          <i class="fa-solid fa-phone text-xs"></i>
+        </a>
+      </div>
+
+      <p class="text-[11px]">&copy; 2027 AnandSagar Public School. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ACTIONS (WHATSAPP & CALL) -->
+  <div class="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2.5">
+    
+    <!-- WhatsApp Contact 1 Floating -->
+    <a href="https://wa.me/918080549535?text=Hello%20AnandSagar%20Public%20School,%20I%20am%20inquiring%20about%20Admissions%202027-2028." 
+       target="_blank"
+       rel="noopener noreferrer"
+       class="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-2.5 rounded-full shadow-2xl hover:scale-105 transition duration-200 border-2 border-white group"
+       title="WhatsApp Helpdesk 1">
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+      <span class="text-xs font-bold hidden md:inline">WA: 8080549535</span>
+    </a>
+
+    <!-- WhatsApp Contact 2 Floating -->
+    <a href="https://wa.me/919359189830?text=Hello%20AnandSagar%20Public%20School,%20I%20am%20inquiring%20about%20Admissions%202027-2028." 
+       target="_blank"
+       rel="noopener noreferrer"
+       class="flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white px-3.5 py-2.5 rounded-full shadow-2xl hover:scale-105 transition duration-200 border-2 border-white group"
+       title="WhatsApp Helpdesk 2">
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+      <span class="text-xs font-bold hidden md:inline">WA: 9359189830</span>
+    </a>
+
+    <!-- Call Floating Button -->
+    <a href="tel:8080549535" 
+       class="w-11 h-11 bg-brand-navy hover:bg-slate-900 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition duration-200 border-2 border-white"
+       title="Direct Call">
+      <i class="fa-solid fa-phone text-sm text-amber-400"></i>
+    </a>
+  </div>
+
+  <!-- JAVASCRIPT: ANIMATIONS & WHATSAPP FORM LOGIC -->
+  <script>
+    // 1. Text Animation Typist Effect
+    const sentences = [
+      "Determination to Excel in Every Field",
+      "CBSE Affiliated Excellence: Pre-Nursery to 10th",
+      "Full Boarding Hostel & Nutritious Care",
+      "Competitive Edge: MH-CET, JEE, NCC & NDA",
+      "Robotics STEAM Lab & Modern Sports"
+    ];
+
+    let sentenceIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const textElement = document.getElementById("animated-text");
+    const typingSpeed = 70;
+    const deletingSpeed = 40;
+    const pauseTime = 1600;
+
+    function typeEffect() {
+      const currentSentence = sentences[sentenceIndex];
+
+      if (!isDeleting) {
+        textElement.textContent = currentSentence.substring(0, charIndex + 1);
+        charIndex++;
+
+        if (charIndex === currentSentence.length) {
+          isDeleting = true;
+          setTimeout(typeEffect, pauseTime);
+          return;
+        }
+      } else {
+        textElement.textContent = currentSentence.substring(0, charIndex - 1);
+        charIndex--;
+
+        if (charIndex === 0) {
+          isDeleting = false;
+          sentenceIndex = (sentenceIndex + 1) % sentences.length;
+        }
+      }
+
+      const speed = isDeleting ? deletingSpeed : typingSpeed;
+      setTimeout(typeEffect, speed);
+    }
+
+    // Start text animation on load
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReducedMotion && textElement) typeEffect();
+
+    document.documentElement.classList.add('js');
+    if ('IntersectionObserver' in window && !prefersReducedMotion) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
+    } else {
+      document.documentElement.classList.remove('js');
+    }
+
+    // 2. WhatsApp Admission Form Submission Handler
+    const form = document.getElementById('whatsappAdmissionForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const studentName = document.getElementById('studentName').value.trim();
+      const parentName = document.getElementById('parentName').value.trim();
+      const contactPhone = document.getElementById('contactPhone').value.trim();
+      const gradeLevel = document.getElementById('gradeLevel').value;
+      const selectedHostelOption = document.querySelector('input[name="hostelFacility"]:checked');
+      const hostelOption = selectedHostelOption ? selectedHostelOption.value : 'Not specified';
+      const targetPhone = document.getElementById('targetWhatsApp').value;
+      const parentMessage = document.getElementById('parentMessage').value.trim();
+
+      const messageLines = [
+        '*ADMISSION INQUIRY (2027-2028)*',
+        '-----------------------------------',
+        '*School:* AnandSagar Public School, Tasgaon',
+        `*Student Name:* ${studentName}`,
+        `*Parent Name:* ${parentName}`,
+        `*Contact:* ${contactPhone}`,
+        `*Grade Applying:* ${gradeLevel}`,
+        `*Hostel Needed:* ${hostelOption}`
+      ];
+      if (parentMessage) messageLines.push(`*Parent Query:* ${parentMessage}`);
+      messageLines.push('-----------------------------------', 'Please share the prospectus, admission procedure, and fee details.');
+
+      const whatsappURL = `https://wa.me/${targetPhone}?text=${encodeURIComponent(messageLines.join('\n'))}`;
+      const whatsappWindow = window.open(whatsappURL, '_blank');
+      if (whatsappWindow) {
+        whatsappWindow.opener = null;
+        document.getElementById('formStatus').textContent = 'WhatsApp opened. Review your inquiry there and press Send to contact the school.';
+      } else {
+        document.getElementById('formStatus').textContent = 'Your browser blocked the new tab. Opening WhatsApp in this tab…';
+        window.location.href = whatsappURL;
+      }
+    });
+  </script>
+</body>
+</html>
